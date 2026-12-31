@@ -14,4 +14,6 @@ Website for Brooke Bloker, LPC (chaostoclarityllc.com). Plain HTML, CSS and Java
 | `HEALTH_TOKEN` | Lets a test run without emailing Brooke (secret) |
 | `HEALTH_TO` | Where those tests go |
 
+The emails it sends use the pictures in `assets/email`.
+
 When `site.css`, `site.js` or `home.js` changes, update the `?v=` date in the pages that load it.
